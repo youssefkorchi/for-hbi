@@ -1,0 +1,14 @@
+body {background-color: white;}
+h1{color:rgb(34, 5, 61);
+    background: fixed;
+background-color: white;
+}
+h1 {text-align: center;
+text-shadow: none;
+border: antiquewhite;
+border-radius: 90%;}
+p {color: rgb(240, 9, 28);}
+h1:hover {color: aqua;}
+p:hover {color: black;}
+img {max-width: 100%;
+max-height: 100%;}
